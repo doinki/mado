@@ -1,5 +1,11 @@
 # @mado/oxlint
 
+## 0.11.0
+
+### Minor Changes
+
+- [#70](https://github.com/doinki/mado/pull/70) [`b1a3a8f`](https://github.com/doinki/mado/commit/b1a3a8ff2305b30366acad78a7bca6c830738929) Thanks [@github-actions](https://github.com/apps/github-actions)! - Sync the built-in rule presets and require oxlint ^1.95.0.
+
 ## 0.10.0
 
 ### Minor Changes
