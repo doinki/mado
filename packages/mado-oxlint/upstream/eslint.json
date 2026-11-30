@@ -1501,7 +1501,7 @@
     "category": "correctness",
     "version": "0.0.3",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "default": true,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unsafe-negation.html"

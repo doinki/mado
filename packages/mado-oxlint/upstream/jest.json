@@ -533,7 +533,7 @@
     "category": "style",
     "version": "0.2.14",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "fixable_suggestion",
     "default": false,
     "recommended": false,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/prefer-to-contain.html"
