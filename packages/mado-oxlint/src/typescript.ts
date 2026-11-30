@@ -135,7 +135,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-unsafe-call.html
   'typescript/no-unsafe-call': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-unsafe-class-instance-assignment.html
-  'typescript/no-unsafe-class-instance-assignment': 'off',
+  'typescript/no-unsafe-class-instance-assignment': 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-unsafe-declaration-merging.html
   'typescript/no-unsafe-declaration-merging': 'error',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-unsafe-enum-assignment.html
