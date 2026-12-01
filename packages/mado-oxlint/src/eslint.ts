@@ -18,7 +18,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/constructor-super.html
   'constructor-super': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/curly.html
-  curly: ['warn', 'multi-line'],
+  curly: 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/default-case.html
   'default-case': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/default-case-last.html
@@ -34,7 +34,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/func-names.html
   'func-names': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/func-style.html
-  'func-style': ['warn', 'declaration'],
+  'func-style': ['warn', 'declaration', { allowArrowFunctions: true }],
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/getter-return.html
   'getter-return': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/eslint/grouped-accessor-pairs.html

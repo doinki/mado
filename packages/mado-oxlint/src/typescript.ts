@@ -183,7 +183,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/prefer-namespace-keyword.html
   'typescript/prefer-namespace-keyword': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/prefer-nullish-coalescing.html
-  'typescript/prefer-nullish-coalescing': 'warn',
+  'typescript/prefer-nullish-coalescing': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/prefer-optional-chain.html
   'typescript/prefer-optional-chain': 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/prefer-promise-reject-errors.html
@@ -219,7 +219,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/strict-boolean-expressions.html
   'typescript/strict-boolean-expressions': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/strict-void-return.html
-  'typescript/strict-void-return': 'warn',
+  'typescript/strict-void-return': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/switch-exhaustiveness-check.html
   'typescript/switch-exhaustiveness-check': 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/typescript/triple-slash-reference.html
@@ -238,10 +238,8 @@ export default {
       files: ['**/*.{ts,tsx,mts,cts}'],
       rules: {
         'typescript/no-implied-eval': 'error',
-        'typescript/no-unnecessary-condition': 'warn',
         'typescript/no-unnecessary-type-conversion': 'warn',
         'typescript/no-unsafe-argument': 'warn',
-        'typescript/no-unsafe-assignment': 'warn',
         'typescript/no-unsafe-call': 'warn',
         'typescript/no-unsafe-member-access': 'warn',
         'typescript/no-unsafe-return': 'warn',
