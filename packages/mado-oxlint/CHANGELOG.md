@@ -1,5 +1,11 @@
 # @mado/oxlint
 
+## 0.12.1
+
+### Patch Changes
+
+- [`c718f1b`](https://github.com/doinki/mado/commit/c718f1bfaa4a144c9e82421ed8160cd3f9beb809) Thanks [@doinki](https://github.com/doinki)! - Allow throwing a `Response` in `typescript/only-throw-error`. Throwing a `Response` from a loader or action, as Remix and React Router do, no longer produces an error in `.ts`, `.tsx`, `.mts`, and `.cts` files. This applies to the DOM `Response` and to the global `Response` that `@types/node` declares. Throwing other values that are not `Error` objects still produces an error.
+
 ## 0.12.0
 
 ### Minor Changes
