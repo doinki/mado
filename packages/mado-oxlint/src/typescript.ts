@@ -243,7 +243,15 @@ export default {
         'typescript/no-unsafe-call': 'warn',
         'typescript/no-unsafe-member-access': 'warn',
         'typescript/no-unsafe-return': 'warn',
-        'typescript/only-throw-error': 'error',
+        'typescript/only-throw-error': [
+          'error',
+          {
+            allow: [
+              { from: 'lib', name: 'Response' },
+              { from: 'package', name: 'Response', package: 'undici-types' },
+            ],
+          },
+        ],
         'typescript/prefer-promise-reject-errors': 'warn',
         'typescript/require-await': 'warn',
       },
