@@ -64,6 +64,18 @@ const rules: OxlintConfig['rules'] = {
   'vitest/no-unneeded-async-expect-function': 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-after-all-blocks.html
   'vitest/padding-around-after-all-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-after-each-blocks.html
+  'vitest/padding-around-after-each-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-all.html
+  'vitest/padding-around-all': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-before-all-blocks.html
+  'vitest/padding-around-before-all-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-before-each-blocks.html
+  'vitest/padding-around-before-each-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-describe-blocks.html
+  'vitest/padding-around-describe-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-expect-groups.html
+  'vitest/padding-around-expect-groups': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-test-blocks.html
   'vitest/padding-around-test-blocks': 'warn',
   // https://oxc.rs/docs/guide/usage/linter/rules/vitest/prefer-called-exactly-once-with.html

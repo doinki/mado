@@ -379,7 +379,7 @@
     "category": "pedantic",
     "version": "0.0.3",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "default": false,
     "recommended": false,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-array-constructor.html"
@@ -819,7 +819,7 @@
     "category": "style",
     "version": "1.33.0",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "default": false,
     "recommended": false,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-implicit-coercion.html"
@@ -2029,7 +2029,7 @@
     "category": "correctness",
     "version": "0.0.3",
     "type_aware": false,
-    "fix": "conditional_fix",
+    "fix": "conditional_suggestion",
     "default": true,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/valid-typeof.html"

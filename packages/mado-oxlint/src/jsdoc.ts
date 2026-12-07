@@ -37,6 +37,8 @@ const rules: OxlintConfig['rules'] = {
   'jsdoc/require-returns-description': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-returns-type.html
   'jsdoc/require-returns-type': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-template-description.html
+  'jsdoc/require-template-description': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-throws-description.html
   'jsdoc/require-throws-description': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-throws-type.html
