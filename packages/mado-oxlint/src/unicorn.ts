@@ -42,7 +42,7 @@ const rules: OxlintConfig['rules'] = {
   // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-anonymous-default-export.html
   'unicorn/no-anonymous-default-export': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-array-callback-reference.html
-  'unicorn/no-array-callback-reference': 'warn',
+  'unicorn/no-array-callback-reference': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-array-fill-with-reference-type.html
   'unicorn/no-array-fill-with-reference-type': 'error',
   // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-array-for-each.html
