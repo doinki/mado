@@ -69,13 +69,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.15",
+    "@babel/runtime": "^7.29.17",
     "eslint-plugin-perfectionist": "^5.14.0",
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "eslint-plugin-trim": "^1.0.3"
   },
   "devDependencies": {
-    "oxlint": "^1.95.0"
+    "oxlint": "^1.97.0"
   },
   "peerDependencies": {
     "oxlint": "^1.95.0"
