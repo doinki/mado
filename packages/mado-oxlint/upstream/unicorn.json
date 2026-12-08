@@ -313,7 +313,7 @@
     "category": "correctness",
     "version": "0.2.18",
     "type_aware": false,
-    "fix": "fixable_suggestion",
+    "fix": "conditional_suggestion",
     "default": true,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-await-in-promise-methods.html"
@@ -720,7 +720,7 @@
     "category": "correctness",
     "version": "0.0.19",
     "type_aware": false,
-    "fix": "pending",
+    "fix": "conditional_fix",
     "default": true,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-useless-length-check.html"
@@ -1105,7 +1105,7 @@
     "category": "style",
     "version": "0.0.20",
     "type_aware": false,
-    "fix": "fixable_suggestion",
+    "fix": "conditional_suggestion",
     "default": false,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/prefer-modern-dom-apis.html"
@@ -1215,7 +1215,7 @@
     "category": "pedantic",
     "version": "0.0.21",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_fix",
     "default": false,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/prefer-prototype-methods.html"

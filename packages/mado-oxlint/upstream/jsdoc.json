@@ -199,6 +199,17 @@
   },
   {
     "scope": "jsdoc",
+    "value": "require-template-description",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "none",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-template-description.html"
+  },
+  {
+    "scope": "jsdoc",
     "value": "require-throws-description",
     "category": "style",
     "version": "1.65.0",

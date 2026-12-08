@@ -59,6 +59,18 @@ const rules: OxlintConfig['rules'] = {
   'jest/no-untyped-mock-factory': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-after-all-blocks.html
   'jest/padding-around-after-all-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-after-each-blocks.html
+  'jest/padding-around-after-each-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-all.html
+  'jest/padding-around-all': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-before-all-blocks.html
+  'jest/padding-around-before-all-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-before-each-blocks.html
+  'jest/padding-around-before-each-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-describe-blocks.html
+  'jest/padding-around-describe-blocks': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-expect-groups.html
+  'jest/padding-around-expect-groups': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-test-blocks.html
   'jest/padding-around-test-blocks': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jest/prefer-called-with.html

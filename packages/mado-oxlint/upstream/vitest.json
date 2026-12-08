@@ -331,6 +331,72 @@
   },
   {
     "scope": "vitest",
+    "value": "padding-around-after-each-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-after-each-blocks.html"
+  },
+  {
+    "scope": "vitest",
+    "value": "padding-around-all",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-all.html"
+  },
+  {
+    "scope": "vitest",
+    "value": "padding-around-before-all-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-before-all-blocks.html"
+  },
+  {
+    "scope": "vitest",
+    "value": "padding-around-before-each-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-before-each-blocks.html"
+  },
+  {
+    "scope": "vitest",
+    "value": "padding-around-describe-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-describe-blocks.html"
+  },
+  {
+    "scope": "vitest",
+    "value": "padding-around-expect-groups",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/padding-around-expect-groups.html"
+  },
+  {
+    "scope": "vitest",
     "value": "padding-around-test-blocks",
     "category": "style",
     "version": "1.75.0",

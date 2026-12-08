@@ -320,6 +320,72 @@
   },
   {
     "scope": "jest",
+    "value": "padding-around-after-each-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-after-each-blocks.html"
+  },
+  {
+    "scope": "jest",
+    "value": "padding-around-all",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-all.html"
+  },
+  {
+    "scope": "jest",
+    "value": "padding-around-before-all-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-before-all-blocks.html"
+  },
+  {
+    "scope": "jest",
+    "value": "padding-around-before-each-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-before-each-blocks.html"
+  },
+  {
+    "scope": "jest",
+    "value": "padding-around-describe-blocks",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-describe-blocks.html"
+  },
+  {
+    "scope": "jest",
+    "value": "padding-around-expect-groups",
+    "category": "style",
+    "version": "next",
+    "type_aware": false,
+    "fix": "fixable_fix",
+    "default": false,
+    "recommended": false,
+    "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jest/padding-around-expect-groups.html"
+  },
+  {
+    "scope": "jest",
     "value": "padding-around-test-blocks",
     "category": "style",
     "version": "1.13.0",
