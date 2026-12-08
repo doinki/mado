@@ -52,15 +52,15 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.15",
+    "@babel/runtime": "^7.29.17",
     "@mado/utils": "workspace:^",
     "react-compiler-runtime": "^1.0.0"
   },
   "devDependencies": {
-    "@babel/preset-react": "^7.29.7",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@babel/preset-react": "^7.29.17",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@vitest/coverage-istanbul": "^5.1.1",
+    "@vitest/coverage-istanbul": "^5.1.2",
     "babel-plugin-react-compiler": "^1.0.0",
     "happy-dom": "^21.0.4",
     "react": "^19.3.1",

@@ -12,34 +12,34 @@
     "prepare": "simple-git-hooks"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
-    "@babel/plugin-transform-runtime": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/preset-typescript": "^7.29.7",
-    "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
-    "@rollup/plugin-babel": "^7.1.0",
+    "@babel/core": "^7.29.17",
+    "@babel/plugin-transform-runtime": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-typescript": "^7.29.17",
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
+    "@rollup/plugin-babel": "^7.2.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-terser": "^1.0.2",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@rollup/plugin-terser": "^1.1.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/typescript6": "^6.0.2",
-    "lint-staged": "^17.6.1",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.95.0",
+    "lint-staged": "^17.7.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "publint": "^0.3.25",
     "rimraf": "^6.1.4",
-    "rollup": "^4.68.8",
+    "rollup": "^4.70.0",
     "rollup-plugin-dts": "^6.5.1",
     "simple-git-hooks": "^2.14.0",
-    "tsrs": "7.1.0-beta.tsrs6",
-    "turbo": "^2.11.13",
+    "tsrs": "7.1.0-rc.1",
+    "turbo": "^2.11.14",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.26.0"
 }
