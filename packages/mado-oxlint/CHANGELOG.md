@@ -1,5 +1,11 @@
 # @mado/oxlint
 
+## 0.13.1
+
+### Patch Changes
+
+- [`efd8a4d`](https://github.com/doinki/mado/commit/efd8a4de6453a1d6ed88b930f8ed820413c70e5b) Thanks [@doinki](https://github.com/doinki)! - Disable `unicorn/no-array-callback-reference`. Passing a function reference directly to an array method, such as `items.map(parseItem)` or `items.filter(isValid)`, no longer produces a warning.
+
 ## 0.13.0
 
 ### Minor Changes
