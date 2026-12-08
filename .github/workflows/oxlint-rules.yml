@@ -32,10 +32,12 @@ jobs:
           fi
 
           pnpm add --save-peer oxlint@latest
+          pnpm add --save-dev --workspace-root oxlint@latest
           pnpm run typecheck
           for preset in src/*.ts; do
             ./node_modules/.bin/oxlint --config "$preset" --print-config > /dev/null
           done
+          (cd "$GITHUB_WORKSPACE" && pnpm exec oxlint --print-config > /dev/null)
 
           oxlint_range=$(pnpm pkg get peerDependencies.oxlint)
           cat > "$GITHUB_WORKSPACE/.changeset/oxlint-rules-${GITHUB_SHA:0:12}.md" <<EOF
@@ -53,4 +55,4 @@ jobs:
           commit-message: 'chore(oxlint): Sync upstream rules'
           title: 'chore(oxlint): Sync upstream rules'
           body: Syncs upstream rule snapshots. When a preset changes, this PR also updates Oxlint dependencies and includes a changeset for `@mado/oxlint`.
-          add-paths: packages/mado-oxlint, pnpm-lock.yaml, .changeset
+          add-paths: package.json, packages/mado-oxlint, pnpm-lock.yaml, .changeset
