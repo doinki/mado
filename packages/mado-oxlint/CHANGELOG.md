@@ -1,5 +1,11 @@
 # @mado/oxlint
 
+## 0.13.2
+
+### Patch Changes
+
+- [#77](https://github.com/doinki/mado/pull/77) [`53254ff`](https://github.com/doinki/mado/commit/53254ff2c84326c03961217a9a39be40622b2c63) Thanks [@doinki](https://github.com/doinki)! - Resolve JS plugins from `@mado/oxlint` itself instead of from your project. Oxlint no longer fails with `Failed to load JS plugin` when the plugins are not hoisted, such as when pnpm runs with `hoist: false`.
+
 ## 0.13.1
 
 ### Patch Changes
