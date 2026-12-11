@@ -1,7 +1,12 @@
+import { fileURLToPath } from 'node:url';
+
 import type { OxlintConfig } from 'oxlint';
 
 export default {
-  jsPlugins: ['eslint-plugin-perfectionist', 'eslint-plugin-simple-import-sort'],
+  jsPlugins: [
+    fileURLToPath(import.meta.resolve('eslint-plugin-perfectionist')),
+    fileURLToPath(import.meta.resolve('eslint-plugin-simple-import-sort')),
+  ],
   rules: {
     'perfectionist/sort-heritage-clauses': 'warn',
     'perfectionist/sort-interfaces': 'warn',

@@ -1,7 +1,9 @@
+import { fileURLToPath } from 'node:url';
+
 import type { OxlintConfig } from 'oxlint';
 
 export default {
-  jsPlugins: ['@tanstack/eslint-plugin-query'],
+  jsPlugins: [fileURLToPath(import.meta.resolve('@tanstack/eslint-plugin-query'))],
   rules: {
     '@tanstack/query/exhaustive-deps': 'error',
     '@tanstack/query/infinite-query-property-order': 'off',
