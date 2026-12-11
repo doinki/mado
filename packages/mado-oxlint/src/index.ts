@@ -1,3 +1,5 @@
+import { fileURLToPath } from 'node:url';
+
 import type { OxlintConfig } from 'oxlint';
 
 import eslint from './eslint.ts';
@@ -13,7 +15,7 @@ import vitest from './vitest.ts';
 
 const config: OxlintConfig = {
   extends: [eslint, imports, node, oxc, promise, react, sort, typescript, unicorn, vitest],
-  jsPlugins: ['eslint-plugin-trim'],
+  jsPlugins: [fileURLToPath(import.meta.resolve('eslint-plugin-trim'))],
   rules: {
     'trim/argument': 'warn',
     'trim/class-name': 'warn',

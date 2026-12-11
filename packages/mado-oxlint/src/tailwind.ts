@@ -1,7 +1,9 @@
+import { fileURLToPath } from 'node:url';
+
 import type { OxlintConfig } from 'oxlint';
 
 export default {
-  jsPlugins: ['eslint-plugin-tailwindcss'],
+  jsPlugins: [fileURLToPath(import.meta.resolve('eslint-plugin-tailwindcss'))],
   rules: {
     'tailwindcss/classnames-order': 'off',
     'tailwindcss/enforces-canonical-classname': 'warn',
