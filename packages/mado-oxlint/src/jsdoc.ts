@@ -11,10 +11,16 @@ const rules: OxlintConfig['rules'] = {
   'jsdoc/empty-tags': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/implements-on-classes.html
   'jsdoc/implements-on-classes': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/no-bad-blocks.html
+  'jsdoc/no-bad-blocks': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/no-blank-blocks.html
   'jsdoc/no-blank-blocks': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/no-defaults.html
   'jsdoc/no-defaults': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-asterisk-prefix.html
+  'jsdoc/require-asterisk-prefix': 'off',
+  // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-hyphen-before-param-description.html
+  'jsdoc/require-hyphen-before-param-description': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-param.html
   'jsdoc/require-param': 'off',
   // https://oxc.rs/docs/guide/usage/linter/rules/jsdoc/require-param-description.html

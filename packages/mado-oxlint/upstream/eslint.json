@@ -2018,7 +2018,7 @@
     "category": "correctness",
     "version": "0.0.3",
     "type_aware": false,
-    "fix": "conditional_fix",
+    "fix": "conditional_suggestion",
     "default": true,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/use-isnan.html"
