@@ -38,7 +38,7 @@
     "category": "style",
     "version": "1.37.0",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_fix",
     "default": false,
     "recommended": false,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/vitest/consistent-vitest-vi.html"
