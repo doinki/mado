@@ -5,7 +5,7 @@
     "category": "style",
     "version": "0.16.11",
     "type_aware": false,
-    "fix": "conditional_fix",
+    "fix": "conditional_safe_fix_or_suggestion",
     "default": false,
     "recommended": false,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/import/consistent-type-specifier-style.html"

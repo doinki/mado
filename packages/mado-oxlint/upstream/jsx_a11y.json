@@ -324,7 +324,7 @@
     "category": "correctness",
     "version": "0.2.1",
     "type_aware": false,
-    "fix": "fixable_fix",
+    "fix": "conditional_suggestion",
     "default": false,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jsx_a11y/no-redundant-roles.html"
@@ -379,7 +379,7 @@
     "category": "correctness",
     "version": "0.0.19",
     "type_aware": false,
-    "fix": "conditional_safe_fix_or_suggestion",
+    "fix": "fixable_suggestion",
     "default": false,
     "recommended": true,
     "docs_url": "https://oxc.rs/docs/guide/usage/linter/rules/jsx_a11y/scope.html"
